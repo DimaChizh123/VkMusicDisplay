@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "vkmusicdisplay",
+	"version": "${version}",
+	"name": "VkMusicDisplay",
+	"description": "Displays what are you listening to on Vk Music",
+	"authors": [
+		"DimaChizh"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/vkmusicdisplay/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.chizh.vkmusicdisplay.VkMusicDisplay"
+		],
+		"client": [
+			"com.chizh.vkmusicdisplay.VkMusicDisplayClient"
+		]
+	},
+	"mixins": [
+		"vkmusicdisplay.mixins.json",
+		{
+			"config": "vkmusicdisplay.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.16.14",
+		"minecraft": "~1.21.6",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
